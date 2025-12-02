@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Trabalho de Português - ANA REPORTAGEM</title>
+    
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fafafa;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        header {
+            background-color: #b79fd8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+            min-height: 70vh;
+        }
+
+        .borda-conto {
+            background: #fff;
+            border: 2px solid #b79fd8;
+            border-radius: 16px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.18), 0 1.5px 6px rgba(74,144,226,0.12);
+            padding: 32px 24px;
+            max-width: 800px;
+            margin: 40px auto;
+            font-size: 1.25em;
+        }
+
+        .borda-conto h2 {
+            margin-top: 0;
+            text-align: center;
+            color: #b79fd8;
+        }
+
+       
+        .borda-conto b {
+            display: block;
+            text-align: center;
+            margin: 32px 0 8px 0;
+            font-size: 1.15em;
+        }
+
+        .img-reportagem {
+            width: 100%;
+            max-width: 400px;
+            display: block;
+            margin: 24px auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        }
+
+        .btn-modo {
+            display: block;
+            margin: 0 auto 24px auto;
+            padding: 10px 24px;
+            background: #b79fd8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-modo:hover {
+            background: #b79fd8;
+        }
+
+        footer {
+            background-color: #b79fd8;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        
+        @media (max-width: 600px) {
+            .borda-conto {
+                padding: 16px 8px;
+                margin: 16px 4px;
+                max-width: 98vw;
+            }
+            main {
+                padding: 8px;
+            }
+            header, footer {
+                padding: 10px;
+                font-size: 1em;
+            }
+            .btn-modo {
+                width: 100%;
+                font-size: 1em;
+            }
+            .img-reportagem {
+                max-width: 98vw;
+            }
+        }
+
+        body.leitura {
+            background: #f5ecd7;
+            color: #222;
+        }
+        body.leitura .borda-conto {
+            background: #fffbe6;
+            color: #222;
+            border-color: #b79fd8;
+            font-size: 1.25em;
+            line-height: 2;
+            letter-spacing: 0.5px;
+        }
+        body.leitura header,
+        body.leitura footer {
+            background-color: #b79fd8;
+        }
+        body.leitura .btn-modo {
+            background: #b79fd8;
+        }
+        body.leitura .borda-conto h2 {
+            color: #b79fd8;
+        }
+
+        nav {
+    margin-top: 16px;
+    text-align: center;
+}
+.nav-btn {
+    display: inline-block;
+    background: #b79fd8;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    margin: 0 8px;
+    font-size: 1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.nav-btn:hover {
+    background: #b79fd8;
+    color: #fff;
+}
+    </style>
+</head>
+<body>
+
+<header>
+    
+<h1>REPORTAGEM</h1>
+<nav>
+    <a href="slam.html" class="nav-btn">Slam</a>
+    <a href="conto.html" class="nav-btn">Conto</a>
+    <a href="reportagem.html" class="nav-btn">Reportagem</a>
+</nav>
+</header>
+
+<main>
+    <button class="btn-modo" onclick="alternarModoLeitura()">Alternar modo claro/leitura</button>
+    <div class="borda-conto">
+        <h2>A CULTURA DO FUTEBOL NO BRASIL</h2>
+        <p>
+O futebol no Brasil é muito mais do que um esporte, é uma parte fundamental da cultura e da identidade nacional. Introduzido em 1894, o futebol rapidamente deixou de ser uma atividade elitista para se tornar a paixão do povo. Hoje, o país é conhecido como o “País do futebol”, uma forma de jogar que combina técnica, criatividade e emoção.<br><br>
+
+<b>A VINDA DO FUTEBOL AO BRASIL</b><br>
+<img src="bola.jpg" alt="Bola de futebol" class="img-reportagem">
+<br>
+Entretanto, como muitos não sabem, antes de sua chegada no conhecido “País do futebol”, seu passado é constituído por uma longa história: Você sabia que a origem do futebol não é brasileira? <br>
+No século X, historiadores contam que os ingleses adquiriram o hábito de chutar uma bola de couro, símbolo da cabeça de um membro do exército da Dinamarca, como forma de comemorar a expulsão dos dinamarqueses de seu país. A ação era realizada anualmente, mas, com o tempo, a prática passou a popularizar-se, e os jogos com a bola passaram a ser realizados com maior frequência.<br><br>
+
+No Brasil, a presença do futebol iniciou-se no ano de 1894, quando um jovem chamado “Charles Miller” trouxe o esporte da Inglaterra, após conviver com a elite brasileira que estudava na Europa. O futebol rapidamente se tornou o esporte mais privilegiado da sociedade.<br>
+Com o crescimento do futebol, o esporte mais praticado no Brasil - o remo - perdeu seu primeiro lugar no pódio e viesse a ficar em segundo plano. Contudo, a primeira equipe de futebol carioca foi o “Fluminense Football Clube”, fundado em 1902, e assim, outros clubes de futebol cariocas também surgiram, como o Flamengo, Vasco da Gama e o Botafogo.<br><br>
+
+<b>FUNDAMENTOS E JOGADORES DO FUTEBOL</b><br><br>
+
+O jogo é composto por duas equipes com 11 jogadores cada, com objetivo de marcar gols, utilizando principalmente os pés, cabeça e tronco para movimentar a bola.<br>
+As regras básicas incluem a duração da partida (90 minutos divididos em dois tempos de 45), a proibição do uso das mãos (exceto pelo goleiro dentro de sua área), e a aplicação de faltas e cartões em casos de infrações.<br>
+Além disso, os fundamentos contam com impedimentos, faltas, tiro livre, pênalti, arremesso lateral, tiro de meta e escanteio.<br>
+A Fédération Internationale de Football Association (FIFA), foi fundada em 1904 e é responsável por organizar competições como a Copa do Mundo e outras a nível internacional, da qual o Brasil já participou 22 vezes.<br>
+O futebol brasileiro possui vários jogadores que se destacaram pelas suas habilidades, técnicas, visão de jogo e finalizações, sendo alguns deles: Pelé, Garrincha, Ronaldo Fenômeno, Zico, Rivelino, Kaká, Romário, Sócrates, Ronaldinho Gaúcho e Neymar Jr.<br>
+<img src="jogadores.jpg" alt="Jogadores de futebol" class="img-reportagem">
+<br>
+
+<b>TÍTULOS DA SELEÇÃO BRASILEIRA</b><br><br>
+
+O Brasil, também conhecido por ser o único pentacampeão da copa do mundo (1958, 1962, 1970, 1994 e 2002), possui outros títulos que são muito importantes e que honram seu reconhecimento e respeito por sua seleção, como: 2 títulos nos Jogos Olímpicos (2016 e 2020), 4 títulos na Copa das Federações (1997, 2005, 2009 e 2013) e 9 títulos na copa América (1919, 1922, 1949, 1989, 1997, 1999, 2004, 2007 e 2019).<br><br>
+
+<b>“PELÉ PAROU A GUERRA”</b><br>
+<img src="pele.jpg" alt="Pelé parou a guerra" class="img-reportagem">
+<br>
+Outro acontecimento importante e histórico foi o amistoso Santos Futebol Clube contra a Seleção do Meio Oeste da Nigéria, em 1969, conhecido também pelo dia em que “O Pelé parou a guerra”. O jogo ocorreu no Benin City e segundo os relatos da época, houve um cessar-fogo temporário para que a população pudesse assistir à partida sem que houvesse perigo; ao final da partida, o Santos venceu de 2 a 1. A história se tornou um dos episódios mais marcantes para o clube do Santos e para a carreira do Pelé.<br>
+A cultura do futebol no Brasil está profundamente ligada ao jeito de ser do povo brasileiro. O futebol não é apenas um esporte, mas uma manifestação cultural que reflete valores como alegria, criatividade, união e evolução. Ele influencia músicas, festas, modos de falar e até tradições familiares. Nas ruas, escolas e imprensa, o futebol está presente como parte da vida cotidiana. Por isso, ele não representa só uma paixão nacional, mas também um importante elemento da cultura brasileira, ajudando a contar a história e a identidade do país.
+        </p>
+    </div>
+</main>
+
+<footer>
+    <p>Nicoly de Oliveira Cruz (148) e Ana Beatriz de Jesus Cavalheiro (148)</p>
+</footer>
+
+<script>
+function alternarModoLeitura() {
+    document.body.classList.toggle('leitura');
+}
+</script>
+</body>
+</html>
